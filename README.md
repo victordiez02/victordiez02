@@ -69,6 +69,29 @@ I like turning things I care about into apps people can actually use.
 
 <br/>
 
+### Mob Variants — No two mobs alike
+
+<table>
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/victordiez02/Mob-Variants/main/RP/pack_icon.png" width="100" alt="Mob Variants logo" />
+    </td>
+    <td width="80%" valign="middle">
+      A texture pack for <i>Minecraft Bedrock</i> that brings your world to life with 400+ new mob skins and 50+ new models, all in the vanilla style.
+    </td>
+  </tr>
+</table>
+
+<p align="left">
+  <a href="https://github.com/victordiez02/Mob-Variants"><img src="https://img.shields.io/badge/GitHub_Repo-24292e?style=for-the-badge&logo=github" alt="Mob Variants repository" /></a>
+  &nbsp;
+  <a href="https://mcpedl.com/mobvariants/"><img src="https://img.shields.io/badge/Download_on_MCPEDL-00A52E?style=for-the-badge&logo=curseforge&logoColor=white" alt="Download Mob Variants on MCPEDL" /></a>
+  &nbsp;
+  <a href="https://www.youtube.com/watch?v=DJu-kk9uIDU"><img src="https://img.shields.io/badge/Watch_Trailer-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the Mob Variants trailer" /></a>
+</p>
+
+<br/>
+
 ---
 
 <p align="center">
